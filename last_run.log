@@ -1,6 +1,7 @@
-# last run 2026-11-29 16:57 UTC
-[watcher] https://www.youtube.com/@AlexHormozi: pulled → 2026-11-29 - AlexHormozi - Unfortunately, Business Really Is This Simple.md
-[watcher] https://www.youtube.com/@Healthpreneur: pulled → 2026-11-29 - Healthpreneur - If You Want More Clients in 2027, Watch This.md
-[watcher] https://www.youtube.com/@lewishowes BLEeFBPDxeE: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@MoGawdatOfficial jI7FgxD2lqI: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=jI7FgxD2lqI&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 2, skipped 8
+# last run 2026-11-30 00:10 UTC
+[watcher] https://www.youtube.com/@TheIcedCoffeeHour: pulled → 2026-11-30 - TheIcedCoffeeHour - ‘Big Short’ Investor This ALWAYS Happens Before The Market B.md
+[watcher] https://www.youtube.com/@THEREALBRADLEA VOOmszPQQH0: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=VOOmszPQQH0&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@THEREALBRADLEA XK02nhPd-Vc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=XK02nhPd-Vc&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow EHJMtwcxS7Y: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=EHJMtwcxS7Y&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2026-11-30 - ChrisWillx - 3,000 people, 2g caffeine & 1 girl on the bus.md
+[watcher] done — pulled 2, skipped 5
