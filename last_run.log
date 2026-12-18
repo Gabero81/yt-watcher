@@ -1,47 +1,25 @@
-# last run 2026-12-18 05:18 UTC
-[watcher] https://www.youtube.com/@PBDPodcast m1SI2fQeDlY: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=m1SI2fQeDlY&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@thekoerneroffice: pulled → 2026-12-18 - thekoerneroffice - The $5KMonth AI Side Hustle Anyone Can Copy.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-18 - TheDiaryOfACEO - Coach To The World's Best CEOs Your Brain Makes You Quit You.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-18 - TheDiaryOfACEO - No.1 Christianity Expert They're Lying About Jesus, I Have T.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-18 - TheDiaryOfACEO - Tyson Fury & Anthony Joshua The Unfiltered Sit-Down They Tho.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-18 - TheDiaryOfACEO - Neuroscientist Who Studies Luck These Small Habits Are Decid.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - Hacker WARNS You Won't Have Any Indication.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Have Money In Stocks, You NEED To See This.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Think Jesus Wasn't Real, You NEED To See This.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Think AI Is Under Control, You NEED To See This.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - The ONE Supplement That Makes Your Body REPAIR Itself.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - The REAL Reason Economists Know A Crash Is Coming.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - The REAL Reason Tyson Fury Knows He'll Knock Out AJ.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Think Ukraine Can Forgive, You NEED To See This.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - Successful People Choose Partners Who Do THIS.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - The SIMPLE Way To BURN The Fat Around Your Organs.md
+# last run 2026-12-18 12:44 UTC
+[watcher] https://www.youtube.com/@Bankless: pulled → 2026-12-18 - Bankless - Even Bitcoin Believers Are Losing Faith.md
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - The REAL Reason Scientists Know Aliens Are Watching Us.md
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Use Wi-Fi, You NEED To See This.md
+[watcher] https://www.youtube.com/@lewishowes: pulled → 2026-12-18 - lewishowes - Stanford Psychologist Why You Sabotage the Things You Want M.md
+[watcher] https://www.youtube.com/@lewishowes vFF43bJ5Vgs: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=vFF43bJ5Vgs&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@lewishowes 9j1vf0FXrZs: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=9j1vf0FXrZs&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@lewishowes: pulled → 2026-12-18 - lewishowes - The 4-Step Blueprint to Stop Needing External Validation Qui.md
+[watcher] https://www.youtube.com/@ShawnRyanShow IFRFU_IJi84: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=IFRFU_IJi84&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2026-12-18 - ShawnRyanShow - The Book of Exodus.md
+[watcher] https://www.youtube.com/@ShawnRyanShow Vdp5xEVT3Mk: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=Vdp5xEVT3Mk&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2026-12-18 - ShawnRyanShow - I've never shared this before.md
+[watcher] https://www.youtube.com/@Powerspod: pulled → 2026-12-18 - Powerspod - How Ray Washburne Took Highland Park Village From $80M to $7.md
+[watcher] https://www.youtube.com/@Powerspod: pulled → 2026-12-18 - Powerspod - The $20B Family Office With One Job Build a Better Family.md
+[watcher] https://www.youtube.com/@Powerspod VZeugMheMQ8: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=VZeugMheMQ8&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@Powerspod EIUgaJMVWHg: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=EIUgaJMVWHg&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - Why High Achievers Stop Winning (The Achiever’s Paradox).md
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - Change Your Identity, Change Your Life Ed Mylett & Brandon J.md
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - The Power of One More How the Greats Think Differently Ed My.md
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - Your Next Level Requires a New You Ed Mylett.md
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - Build a Life You Don’t Need to Escape From With Dean Grazios.md
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-18 - EdMylettShow - How Great Leaders Sell a Big Dream (And Why You Should Too).md
 [watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
 [watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] hit MAX_PER_RUN — remaining videos will be picked up next run
-[watcher] pruned 2026-12-04 - MeetKevin - The Economy JUST Sht its Pants.md (older than 14 days)
-[watcher] pruned 2026-12-04 - biggerpockets - The Worst Housing Market in 3 Decades (2027 Housing Market P.md (older than 14 days)
-[watcher] pruned 2026-12-04 - Healthpreneur - I Donated $3,000,000 To Canada Soccer.md (older than 14 days)
-[watcher] pruned 2026-12-04 - KenMcElroy - How to Build Wealth SO Fast It Feels ILLEGAL.md (older than 14 days)
-[watcher] pruned 2026-12-04 - PBDPodcast - Florida AG on Epstein, Andrew Tate and the Fight Against Big.md (older than 14 days)
-[watcher] pruned 2026-12-04 - MeetKevin - We need to Talk about Tesla (and SpaceX).md (older than 14 days)
-[watcher] pruned 2026-12-04 - DumbMoneyLive - Jensen Huang Just Made AI More Complicated.md (older than 14 days)
-[watcher] pruned 2026-12-04 - TheChrisNaugle - Give Me 11 Minutes And I'll Show You How To Not Outlive Your.md (older than 14 days)
-[watcher] pruned 2026-12-04 - THEREALBRADLEA - $2 Billion Realtor What Your Agent Hopes You Never Find Out.md (older than 14 days)
-[watcher] pruned 2026-12-04 - MeetKevin - I'm SHOCKED by the Jensen Congressional Hearing.md (older than 14 days)
-[watcher] pruned 2026-12-04 - lewishowes - What High Performers Know About Self-Doubt That You Don't Dr.md (older than 14 days)
-[watcher] pruned 2026-12-04 - THEREALBRADLEA - Dave Ramsey Is Wrong Why You Should NEVER Pay Off Your Mortg.md (older than 14 days)
-[watcher] pruned 2026-12-04 - ShawnRyanShow - Chase Rice - Shawn Ryan's First Question Brings Out a Countr.md (older than 14 days)
-[watcher] pruned 2026-12-04 - lewishowes - Give Me 30 Minutes and 2027 Will Be Your Best Year.md (older than 14 days)
-[watcher] pruned 2026-12-04 - Powerspod - Stories From A Legendary Texas Wildcatter.md (older than 14 days)
-[watcher] pruned 2026-12-04 - Bankless - Can AI Break Crypto.md (older than 14 days)
-[watcher] pruned 2026-12-04 - TheDiaryOfACEOClips - The REAL Reason Scientists Know Everything Will End.md (older than 14 days)
-[watcher] pruned 2026-12-04 - RyanPineda - Billionaire Hobby Lobby Founder DEFENDS Radical Christian Bu.md (older than 14 days)
-[watcher] pruned 2026-12-04 - ChrisWillx - The Brutal Truth About Medieval Warfare - Dan Jones (4K).md (older than 14 days)
-[watcher] pruned 2026-12-04 - ChrisWillx - The Dark Truth Behind The Chernobyl Disaster.md (older than 14 days)
-[watcher] pruned 2026-12-04 - EdMylettShow - How To Handle Rejection Without Giving Up On Your Goals.md (older than 14 days)
-[watcher] pruned 2026-12-04 - MeetKevin - NSA JUST Warned Banks & Crypto are Screwed [Cryptography Bre.md (older than 14 days)
-[watcher] done — pulled 15, skipped 10
+[watcher] done — pulled 15, skipped 32
