@@ -1,9 +1,9 @@
-# last run 2026-12-18 23:43 UTC
+# last run 2026-12-19 05:07 UTC
 [watcher] https://www.youtube.com/@TobyMathis cBzZsxHgnFc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=cBzZsxHgnFc&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-18 - THEREALBRADLEA - If I Lost Everything in 2027, This Is Exactly What I'd Do.md
-[watcher] https://www.youtube.com/@mreflow: pulled → 2026-12-18 - mreflow - AI News We Got A Flood of New AI This Week!.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-18 - TheDiaryOfACEOClips - If YOU Care What People Think, You NEED To See This.md
-[watcher] https://www.youtube.com/@lewishowes mJPPqnnyCSQ: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=mJPPqnnyCSQ&format=text&include_timestamp=true) — will retry next run
 [watcher] https://www.youtube.com/@ShawnRyanShow TZVmBBlNhqo: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=TZVmBBlNhqo&format=text&include_timestamp=true) — will retry next run
 [watcher] https://www.youtube.com/@MoGawdatOfficial HVgBGdmKPiM: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=HVgBGdmKPiM&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 3, skipped 16
+[watcher] https://www.youtube.com/@ChrisWillx eBePG4ykA_A: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=eBePG4ykA_A&format=text&include_timestamp=true) — will retry next run
+[watcher] pruned 2026-12-05 - GeorgeGammon - Amazon Just Released Shocking News...They Could Be The Canar.md (older than 14 days)
+[watcher] pruned 2026-12-05 - TobyMathis - 3 Great Rules Of Money And Why They Won't Work Without This.md (older than 14 days)
+[watcher] pruned 2026-12-05 - MeetKevin - Firing the CEO of Nvidia Again 10Q Scandal.md (older than 14 days)
+[watcher] done — pulled 0, skipped 5
