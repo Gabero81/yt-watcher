@@ -1,3 +1,6 @@
-# last run 2026-12-19 12:00 UTC
+# last run 2026-12-19 17:01 UTC
+[watcher] https://www.youtube.com/@AnthonyPompliano: pulled → 2026-12-19 - AnthonyPompliano - Bitcoin, AI Swarms & the 10x Acceleration Coming in 2027.md
 [watcher] https://www.youtube.com/@TobyMathis cBzZsxHgnFc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=cBzZsxHgnFc&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 0, skipped 4
+[watcher] https://www.youtube.com/@lewishowes SxuMX9fLfJ8: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=SxuMX9fLfJ8&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-19 - EdMylettShow - The Self Confidence Crash Course Start Building Your Confide.md
+[watcher] done — pulled 2, skipped 6
