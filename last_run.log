@@ -1,9 +1,3 @@
-# last run 2026-12-19 05:07 UTC
+# last run 2026-12-19 12:00 UTC
 [watcher] https://www.youtube.com/@TobyMathis cBzZsxHgnFc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=cBzZsxHgnFc&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ShawnRyanShow TZVmBBlNhqo: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=TZVmBBlNhqo&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@MoGawdatOfficial HVgBGdmKPiM: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=HVgBGdmKPiM&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ChrisWillx eBePG4ykA_A: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=eBePG4ykA_A&format=text&include_timestamp=true) — will retry next run
-[watcher] pruned 2026-12-05 - GeorgeGammon - Amazon Just Released Shocking News...They Could Be The Canar.md (older than 14 days)
-[watcher] pruned 2026-12-05 - TobyMathis - 3 Great Rules Of Money And Why They Won't Work Without This.md (older than 14 days)
-[watcher] pruned 2026-12-05 - MeetKevin - Firing the CEO of Nvidia Again 10Q Scandal.md (older than 14 days)
-[watcher] done — pulled 0, skipped 5
+[watcher] done — pulled 0, skipped 4
