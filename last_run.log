@@ -1,5 +1,10 @@
-# last run 2026-12-21 05:35 UTC
-[watcher] https://www.youtube.com/@thekoerneroffice: pulled → 2026-12-21 - thekoerneroffice - The Simple Seasonal Business That Pays Up to $15KJob.md
-[watcher] https://www.youtube.com/@THEREALBRADLEA aukbWSsmAX0: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=aukbWSsmAX0&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@Healthpreneur eUzflJqizi8: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=eUzflJqizi8&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 1, skipped 4
+# last run 2026-12-21 15:11 UTC
+[watcher] https://www.youtube.com/@Bankless: pulled → 2026-12-21 - Bankless - Could KYC Be Coming to AI Downloads.md
+[watcher] https://www.youtube.com/@ZeihanonGeopolitics: pulled → 2026-12-21 - ZeihanonGeopolitics - Trump and His Cabinet Peter Zeihan.md
+[watcher] https://www.youtube.com/@biggerpockets: pulled → 2026-12-21 - biggerpockets - $6,000+Month Cash Flow in 5 Years with (Only) Small Multifam.md
+[watcher] https://www.youtube.com/@THEREALBRADLEA 0XeEBDIVUoo: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@DavidBayer33: pulled → 2026-12-21 - DavidBayer33 - Neuroscience Just Discovered What Secret Societies Have Know.md
+[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-21 - TheDiaryOfACEO - Passive Income Experts Nobody Sees This 2027 Opportunity Yet.md
+[watcher] https://www.youtube.com/@lewishowes L6hsRVdVHvs: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@lewishowes ncguf63JnSI: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=ncguf63JnSI&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 5, skipped 8
