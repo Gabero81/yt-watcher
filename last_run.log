@@ -1,10 +1,9 @@
-# last run 2026-12-23 17:17 UTC
-[watcher] https://www.youtube.com/@biggerpockets: pulled → 2026-12-23 - biggerpockets - I Bought 3 Rentals in 90 Days (Using ONE HELOC).md
-[watcher] https://www.youtube.com/@PBDPodcast 2lE2UCOL25c: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=2lE2UCOL25c&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@THEREALBRADLEA CoTCKrZCLtM: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@lewishowes: pulled → 2026-12-23 - lewishowes - The Neuroscientist’s Guide to Getting Everything You Want in.md
-[watcher] https://www.youtube.com/@lewishowes jIjUuzmsgx8: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=jIjUuzmsgx8&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@lewishowes 6eIoJy3VS_k: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=6eIoJy3VS_k&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@Powerspod: pulled → 2026-12-23 - Powerspod - David Moore Has Bought 70,000 Apartments and Says the Worst.md
-[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2026-12-23 - ChrisWillx - How 20 Seconds Can Change Your Entire Life.md
-[watcher] done — pulled 4, skipped 11
+# last run 2026-12-23 22:56 UTC
+[watcher] https://www.youtube.com/@TheIcedCoffeeHour t9eSqLR0iZc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=t9eSqLR0iZc&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ClintCoons: pulled → 2026-12-23 - ClintCoons - Wholesaling Real Estate Just Changed - What You Need To Know.md
+[watcher] https://www.youtube.com/@TheChrisNaugle MPajniPWAjM: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=MPajniPWAjM&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@TheChrisNaugle tkKulLPAt6A: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@TheChrisNaugle 2M_VZk6BuJM: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-23 - TheDiaryOfACEOClips - If YOU Drink Alcohol, You NEED To See This.md
+[watcher] https://www.youtube.com/@ShawnRyanShow JvJHQ9m0Fxg: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=JvJHQ9m0Fxg&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 2, skipped 17
