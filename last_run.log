@@ -1,5 +1,12 @@
-# last run 2026-12-24 13:50 UTC
-[watcher] https://www.youtube.com/@TexasEnergyandPower bRgo6ive9bY: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=bRgo6ive9bY&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-24 - TheDiaryOfACEO - Child Psychologist's Warning We're Raising A Generation That.md
+# last run 2026-12-24 20:00 UTC
+[watcher] https://www.youtube.com/@TexasEnergyandPower: pulled → 2026-12-24 - TexasEnergyandPower - What Texas and Australia can learn from each other.md
+[watcher] https://www.youtube.com/@AlexHormozi O5sUBI9-8DE: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=O5sUBI9-8DE&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@PBDPodcast 7OVkkcB6LpU: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=7OVkkcB6LpU&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@PBDPodcast: pulled → 2026-12-24 - PBDPodcast - The SAS Operator Who Made Terrorists Fear Death PBD Podcast.md
+[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-24 - THEREALBRADLEA - Ex-Financial Planner Reveals the Wall Street Trap.md
+[watcher] https://www.youtube.com/@DavidBayer33: pulled → 2026-12-24 - DavidBayer33 - The 6 Laws That GOVERN All Reality.md
+[watcher] https://www.youtube.com/@BibleStudyWithMyronGolden: pulled → 2026-12-24 - BibleStudyWithMyronGolden - How to Get the Best Gift Ever.md
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-24 - TheDiaryOfACEOClips - War Expert WARNS Russia Will Be Coming.md
 [watcher] https://www.youtube.com/@ShawnRyanShow g834dZvo-jQ: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=g834dZvo-jQ&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 1, skipped 9
+[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2026-12-24 - ChrisWillx - The Best Moments Of Modern Wisdom (2026).md
+[watcher] done — pulled 7, skipped 9
