@@ -1,9 +1,13 @@
-# last run 2026-12-23 22:56 UTC
-[watcher] https://www.youtube.com/@TheIcedCoffeeHour t9eSqLR0iZc: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=t9eSqLR0iZc&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ClintCoons: pulled → 2026-12-23 - ClintCoons - Wholesaling Real Estate Just Changed - What You Need To Know.md
-[watcher] https://www.youtube.com/@TheChrisNaugle MPajniPWAjM: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=MPajniPWAjM&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@TheChrisNaugle tkKulLPAt6A: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@TheChrisNaugle 2M_VZk6BuJM: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-23 - TheDiaryOfACEOClips - If YOU Drink Alcohol, You NEED To See This.md
+# last run 2026-12-24 06:02 UTC
+[watcher] https://www.youtube.com/@GeorgeGammon: pulled → 2026-12-24 - GeorgeGammon - BREAKING Central Banks Are Now SELLING GOLD...Here's Why.md
+[watcher] https://www.youtube.com/@MeetKevin: pulled → 2026-12-24 - MeetKevin - Tom Lee JUST Rugged $118 MILLION.md
+[watcher] https://www.youtube.com/@MeetKevin: pulled → 2026-12-24 - MeetKevin - TRUMP JUST DOUBLE TACO'd!!!.md
+[watcher] https://www.youtube.com/@AnthonyPompliano: pulled → 2026-12-24 - AnthonyPompliano - $100 Million To Zero Overnight The Craziest Comeback In Tech.md
+[watcher] https://www.youtube.com/@TheChrisNaugle MPajniPWAjM: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@PBDPodcast eScS7HlzmKs: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=eScS7HlzmKs&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@thekoerneroffice: pulled → 2026-12-24 - thekoerneroffice - He Makes $15KMonth Selling Ads on Cartoon Maps.md
+[watcher] https://www.youtube.com/@Healthpreneur 2z_51tC58eo: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=2z_51tC58eo&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow g834dZvo-jQ: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=g834dZvo-jQ&format=text&include_timestamp=true) — will retry next run
 [watcher] https://www.youtube.com/@ShawnRyanShow JvJHQ9m0Fxg: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=JvJHQ9m0Fxg&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 2, skipped 17
+[watcher] https://www.youtube.com/@ChrisWillx eZtjErmf68M: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=eZtjErmf68M&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 5, skipped 10
