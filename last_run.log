@@ -1,4 +1,5 @@
-# last run 2026-12-25 00:15 UTC
-[watcher] https://www.youtube.com/@AlexHormozi O5sUBI9-8DE: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=O5sUBI9-8DE&format=text&include_timestamp=true) — will retry next run
+# last run 2026-12-25 06:01 UTC
+[watcher] https://www.youtube.com/@PBDPodcast lxf8d4Pzq1A: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=lxf8d4Pzq1A&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@THEREALBRADLEA atBaEbVw-yY: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=atBaEbVw-yY&format=text&include_timestamp=true) — will retry next run
 [watcher] https://www.youtube.com/@Healthpreneur SwcCvsDj5vk: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=SwcCvsDj5vk&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 0, skipped 10
+[watcher] done — pulled 0, skipped 7
