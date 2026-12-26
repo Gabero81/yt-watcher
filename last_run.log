@@ -1,6 +1,4 @@
-# last run 2026-12-25 23:59 UTC
-[watcher] https://www.youtube.com/@PBDPodcast l-uqb8k8iDo: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=l-uqb8k8iDo&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@THEREALBRADLEA XaaJDlaMxw8: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=XaaJDlaMxw8&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2026-12-25 - ShawnRyanShow - They Thought I Was Dead - Navy SEALs Survive the Most Chaoti.md
+# last run 2026-12-26 05:51 UTC
+[watcher] https://www.youtube.com/@ShawnRyanShow 52Wrc5Kv7cI: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=52Wrc5Kv7cI&format=text&include_timestamp=true) — will retry next run
 [watcher] https://www.youtube.com/@ChrisWillx 29cVduytDnU: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=29cVduytDnU&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 1, skipped 5
+[watcher] done — pulled 0, skipped 4
