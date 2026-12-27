@@ -1,6 +1,5 @@
-# last run 2026-12-27 18:54 UTC
-[watcher] https://www.youtube.com/@TheIcedCoffeeHour: pulled → 2026-12-27 - TheIcedCoffeeHour - Stevewilldoit Breaks Silence On $65M Income, Spending EVERYT.md
-[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-27 - THEREALBRADLEA - How One Ad Turned $575 Into $2.5 Million.md
-[watcher] https://www.youtube.com/@Healthpreneur: pulled → 2026-12-27 - Healthpreneur - How to Actually Hit Your Business Goals in 2027.md
-[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2026-12-27 - ChrisWillx - “The Fall Of Rome Wasn’t The End Of Rome” - Tom Holland.md
-[watcher] done — pulled 4, skipped 15
+# last run 2026-12-27 23:51 UTC
+[watcher] https://www.youtube.com/@PBDPodcast Nm68NMisPOQ: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=Nm68NMisPOQ&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@THEREALBRADLEA fTCehbZyX5Q: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=fTCehbZyX5Q&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow wN6CsI5Z95s: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=wN6CsI5Z95s&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 0, skipped 8
