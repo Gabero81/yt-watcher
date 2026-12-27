@@ -1,3 +1,3 @@
-# last run 2026-12-27 05:41 UTC
-[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2026-12-27 - ShawnRyanShow - Navy SEAL They Took My Seat. That Was Supposed to Be Me.md
-[watcher] done — pulled 1, skipped 4
+# last run 2026-12-27 13:11 UTC
+[watcher] https://www.youtube.com/@MoGawdatOfficial lMFpJY9ctc4: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=lMFpJY9ctc4&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 0, skipped 2
