@@ -1,5 +1,5 @@
-# last run 2026-12-27 23:51 UTC
-[watcher] https://www.youtube.com/@PBDPodcast Nm68NMisPOQ: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=Nm68NMisPOQ&format=text&include_timestamp=true) — will retry next run
+# last run 2026-12-28 06:23 UTC
+[watcher] https://www.youtube.com/@PBDPodcast 6Hi78aAkwv0: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=6Hi78aAkwv0&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@thekoerneroffice: pulled → 2026-12-28 - thekoerneroffice - Sell This $12.99 PDF on Repeat (AI Makes It for You).md
 [watcher] https://www.youtube.com/@THEREALBRADLEA fTCehbZyX5Q: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=fTCehbZyX5Q&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ShawnRyanShow wN6CsI5Z95s: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=wN6CsI5Z95s&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 0, skipped 8
+[watcher] done — pulled 1, skipped 6
