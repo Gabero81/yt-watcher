@@ -1,9 +1,3 @@
-# last run 2026-12-29 02:59 UTC
-[watcher] https://www.youtube.com/@GrahamStephan: pulled → 2026-12-29 - GrahamStephan - It’s Official The Housing Market Is Absolutely Fd.md
-[watcher] https://www.youtube.com/@AnthonyPompliano: pulled → 2026-12-29 - AnthonyPompliano - Why 2027 Is The Year The Bull Market Gets Unleashed.md
-[watcher] https://www.youtube.com/@biggerpockets: could not list uploads (HTTPSConnectionPool(host='transcriptapi.com', port=443): Read timed out. (read timeout=20))
-[watcher] https://www.youtube.com/@ClintCoons: pulled → 2026-12-29 - ClintCoons - How To Finance An LLC-Owned Rental When The Bank Says No.md
-[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-29 - THEREALBRADLEA - Mortgage Insider Why I'll Never Pay Off My House.md
-[watcher] https://www.youtube.com/@mreflow bEwEaXOyqTw: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=bEwEaXOyqTw&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ShawnRyanShow liNT_1WFe7M: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=liNT_1WFe7M&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 4, skipped 20
+# last run 2026-12-29 12:29 UTC
+[watcher] https://www.youtube.com/@EdMylettShow: pulled → 2026-12-29 - EdMylettShow - Why You Keep Repeating the Same Patterns—and How to Change.md
+[watcher] done — pulled 1, skipped 7
