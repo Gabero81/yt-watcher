@@ -1,19 +1,9 @@
-# last run 2026-12-28 19:03 UTC
-[watcher] https://www.youtube.com/@TheIcedCoffeeHour hNcW1XAJxTo: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=hNcW1XAJxTo&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@MeetKevin: pulled → 2026-12-28 - MeetKevin - Why Trump JUST Bombed Cuba [Full Details].md
-[watcher] https://www.youtube.com/@Bankless: pulled → 2026-12-28 - Bankless - Can Ethereum Survive AI and Quantum Computers.md
-[watcher] https://www.youtube.com/@KenMcElroy JkdA0NAgw_c: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@biggerpockets: pulled → 2026-12-28 - biggerpockets - Making $10,000Month with JUST 5 Rental Properties.md
-[watcher] https://www.youtube.com/@TheChrisNaugle EFVgEgbus1M: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@PBDPodcast NR5vfLoN0wg: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=NR5vfLoN0wg&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@THEREALBRADLEA zpksEpdfGIs: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=zpksEpdfGIs&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@DavidBayer33: pulled → 2026-12-28 - DavidBayer33 - If You Don't Understand Alchemy, You Don't Understand Realit.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEO: pulled → 2026-12-28 - TheDiaryOfACEO - There's A Hidden Switch Inside You That Ignites Right Before.md
-[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-28 - TheDiaryOfACEOClips - AI Expert WARNS You Don't Need The Humans Anymore.md
-[watcher] https://www.youtube.com/@lewishowes: pulled → 2026-12-28 - lewishowes - Psychologists Tested 1,000 Conversations Here's What Really.md
-[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2026-12-28 - ShawnRyanShow - Bryon Hargis - Former SpaceX Exec “We’ve Lost the World War.md
-[watcher] https://www.youtube.com/@ShawnRyanShow mBPKZ6-1iPs: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=mBPKZ6-1iPs&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@Powerspod fIMtOg8IxkU: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=fIMtOg8IxkU&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ChrisWillx n8OIKGcrJcM: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=n8OIKGcrJcM&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2026-12-28 - ChrisWillx - 17 Lessons For 2027.md
-[watcher] done — pulled 9, skipped 19
+# last run 2026-12-29 02:59 UTC
+[watcher] https://www.youtube.com/@GrahamStephan: pulled → 2026-12-29 - GrahamStephan - It’s Official The Housing Market Is Absolutely Fd.md
+[watcher] https://www.youtube.com/@AnthonyPompliano: pulled → 2026-12-29 - AnthonyPompliano - Why 2027 Is The Year The Bull Market Gets Unleashed.md
+[watcher] https://www.youtube.com/@biggerpockets: could not list uploads (HTTPSConnectionPool(host='transcriptapi.com', port=443): Read timed out. (read timeout=20))
+[watcher] https://www.youtube.com/@ClintCoons: pulled → 2026-12-29 - ClintCoons - How To Finance An LLC-Owned Rental When The Bank Says No.md
+[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-29 - THEREALBRADLEA - Mortgage Insider Why I'll Never Pay Off My House.md
+[watcher] https://www.youtube.com/@mreflow bEwEaXOyqTw: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=bEwEaXOyqTw&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@ShawnRyanShow liNT_1WFe7M: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=liNT_1WFe7M&format=text&include_timestamp=true) — will retry next run
+[watcher] done — pulled 4, skipped 20
