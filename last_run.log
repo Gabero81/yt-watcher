@@ -1,7 +1,9 @@
-# last run 2026-12-31 17:54 UTC
-[watcher] https://www.youtube.com/@MeetKevin 0SdPYm0wzps: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@RyanPineda: pulled → 2026-12-31 - RyanPineda - The Testosterone Shortage Almost Killed Him, They He Discove.md
-[watcher] https://www.youtube.com/@DavidBayer33: pulled → 2026-12-31 - DavidBayer33 - I'm begging you to fix your attention span (before it's too.md
-[watcher] https://www.youtube.com/@BibleStudyWithMyronGolden: pulled → 2026-12-31 - BibleStudyWithMyronGolden - Why You Can’t Make Millions Without Making A Mess.md
-[watcher] https://www.youtube.com/@lewishowes 1QKeswijMIY: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=1QKeswijMIY&format=text&include_timestamp=true) — will retry next run
-[watcher] done — pulled 3, skipped 10
+# last run 2026-12-31 23:36 UTC
+[watcher] https://www.youtube.com/@TheIcedCoffeeHour 4SUCajif_aU: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=4SUCajif_aU&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@MeetKevin: pulled → 2026-12-31 - MeetKevin - ah crap.md
+[watcher] https://www.youtube.com/@PBDPodcast 9C4ln1GSLVU: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=9C4ln1GSLVU&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@THEREALBRADLEA: pulled → 2026-12-31 - THEREALBRADLEA - This Man Believes the Earth Is Flat. We Let AI Debate Him.md
+[watcher] https://www.youtube.com/@Healthpreneur sdab71KJcM0: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=sdab71KJcM0&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2026-12-31 - TheDiaryOfACEOClips - Neuroscientist Reveals 5 Second Trick To Kill Stress.md
+[watcher] https://www.youtube.com/@ShawnRyanShow rWAAB-EREpw: no captions — skipped (MediaScribe fallback)
+[watcher] done — pulled 3, skipped 16
