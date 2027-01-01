@@ -1,9 +1,9 @@
-# last run 2027-01-01 16:41 UTC
-[watcher] https://www.youtube.com/@Bankless: pulled → 2027-01-01 - Bankless - AI Is Forcing Crypto to Rewrite Its Rules.md
-[watcher] https://www.youtube.com/@RyanPineda Ed2THh3rc7Y: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=Ed2THh3rc7Y&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@biggerpockets: pulled → 2027-01-01 - biggerpockets - Chad Carson 100 Rental Properties WON’T Set You Free.md
-[watcher] https://www.youtube.com/@AlexHormozi: pulled → 2027-01-01 - AlexHormozi - If You Want 2027 to Be the Best Year of Your Life, Watch Thi.md
-[watcher] https://www.youtube.com/@THEREALBRADLEA Q4ihlUCZXTY: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=Q4ihlUCZXTY&format=text&include_timestamp=true) — will retry next run
-[watcher] https://www.youtube.com/@lewishowes VuS_Hd53btw: no captions — skipped (MediaScribe fallback)
-[watcher] https://www.youtube.com/@HeroicBrian: could not list uploads (HTTP 408: {"detail":"Request failed, please retry"})
-[watcher] done — pulled 3, skipped 6
+# last run 2027-01-01 23:37 UTC
+[watcher] https://www.youtube.com/@TheChrisNaugle OCiXEKdhbvg: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=OCiXEKdhbvg&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@THEREALBRADLEA ch2b-cXW-0k: transcript error (408 Client Error: Request Timeout for url: https://transcriptapi.com/api/v2/youtube/transcript?video_url=ch2b-cXW-0k&format=text&include_timestamp=true) — will retry next run
+[watcher] https://www.youtube.com/@mreflow: pulled → 2027-01-01 - mreflow - AI News Anthropic Really Messed This Up.md
+[watcher] https://www.youtube.com/@TheDiaryOfACEOClips: pulled → 2027-01-01 - TheDiaryOfACEOClips - If YOU Think AI Can't Escape, You NEED To See This.md
+[watcher] https://www.youtube.com/@lewishowes qlQrPOnUEGU: no captions — skipped (MediaScribe fallback)
+[watcher] https://www.youtube.com/@ShawnRyanShow: pulled → 2027-01-01 - ShawnRyanShow - Rob Luna - The Greatest Opportunity to Build Wealth in Our L.md
+[watcher] https://www.youtube.com/@ChrisWillx: pulled → 2027-01-01 - ChrisWillx - The Advice That Got Caleb Hammer Cancelled.md
+[watcher] done — pulled 4, skipped 17
